@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | Shraddha Dhumal</title>
+    <link rel="icon" href="./assets/profile.jpeg">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">SD.</a>
+
+        <ul class="rightMenus">
+            <li><a href="index.html" class="menuItem">
+                <i class="fa-solid fa-house"></i> Home</a></li>
+
+            <li><a href="AboutMe.html" class="menuItem">
+                <i class="fa-solid fa-user"></i> About Me</a></li>
+
+            <li><a href="projects.html" class="menuItem">
+                <i class="fa-solid fa-folder-open"></i> Projects</a></li>
+
+            <li><a href="Skills.html" class="menuItem">
+                <i class="fa-solid fa-brain"></i> Skills</a></li>
+
+            <li><a href="Qualification.html" class="menuItem">
+                <i class="fa-solid fa-user-graduate"></i> Education</a></li>
+
+            <li><a href="CertiAchiv.html" class="menuItem">
+                <i class="fa-solid fa-certificate"></i> Certifications</a></li>
+
+            <li><a href="ContactMe.html" class="menuItem active">
+                <i class="fa-solid fa-address-book"></i> Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+
+        <h1 class="pageHeading">Contact Me</h1>
+
+        <div class="contactLayout">
+
+            <div class="card">
+                <h2>Get in Touch</h2>
+
+                <p>
+                    I am open to internship opportunities,
+                    software development roles and professional
+                    collaborations.
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    <b>Email:</b><br>
+                    <a href="mailto:shraddhadhumal549@gmail.com">
+                        shraddhadhumal549@gmail.com
+                    </a>
+                </p>
+
+                <div class="socialLinks">
+                    <a href="https://github.com/Shraddhadhumal-31"
+                       target="_blank" rel="noopener" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/shraddha-dhumal-04092835a"
+                       target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="card">
+
+                <h2>Send a Message</h2>
+
+                <form action="mailto:shraddhadhumal549@gmail.com"
+                      method="POST" enctype="text/plain">
+
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" name="Name"
+                           placeholder="Enter your name" required>
+
+                    <label for="email-add">Email Address</label>
+                    <input type="email" id="email-add" name="Email"
+                           placeholder="Enter your email" required>
+
+                    <label for="contactNumber">Contact Number (Optional)</label>
+                    <input type="tel" id="contactNumber" name="Contact"
+                           pattern="[6-9][0-9]{9}"
+                           placeholder="Enter 10-digit mobile number">
+
+                    <label for="subject">Subject</label>
+                    <select id="subject" name="Subject" required>
+                        <option value="">Select Subject</option>
+                        <option>Internship Opportunity</option>
+                        <option>Job Opportunity</option>
+                        <option>Project Collaboration</option>
+                        <option>General Enquiry</option>
+                    </select>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="Message"
+                              rows="5" placeholder="Write your message"
+                              required></textarea>
+
+                    <div class="buttons">
+                        <input type="submit" value="Send Message" class="btn">
+                    </div>
+
+                    <p>
+                        This form opens your email application.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shraddha Dhumal | Personal Portfolio</p>
+    </footer>
+
+</body>
+</html>
